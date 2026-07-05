@@ -1,16 +1,29 @@
-## Hi there 👋
+# Haryts
 
-<!--
-**HarytsIntelligence/HarytsIntelligence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Operational Intelligence Platform
 
-Here are some ideas to get you started:
+Transform operational documents, procedures, work orders, and enterprise knowledge into trusted, cited answers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core capabilities
+
+- Operational Intelligence
+- Knowledge Intelligence
+- Enterprise AI Search
+- Knowledge Health
+- Operational Memory
+- AI Transparency
+
+## Platform
+
+🌐 https://haryts.com
+
+## Current Releases
+
+- Engine v0.4.0-alpha
+- Website v0.1.0-alpha
+
+## Philosophy
+
+> Trust every answer.
+
+Every answer should be grounded, cited, explainable and measurable.
